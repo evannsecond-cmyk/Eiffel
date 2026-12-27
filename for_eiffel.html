@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120f29">
+<title>For Eiffel, with wonder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: dark;
+  --sky: #120f29;
+  --ink: #f1edfa;
+  --mute: #aca5cc;
+  --star: #ffd59e;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); background: var(--sky); }
+body {
+  margin: 0;
+  background: var(--sky);
+  color: var(--ink);
+  font: 300 1.2rem/1.65 "Newsreader", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+main { position: relative; max-width: 34rem; margin: 0 auto; padding: 0 1.5rem; }
+section {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 43svh 0 max(9vh, 3rem);
+  text-align: center;
+  text-shadow: 0 0 14px var(--sky), 0 0 5px var(--sky);
+  opacity: .12;
+  transform: translateY(10px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+section.on { opacity: 1; transform: translateY(0); }
+p { margin: 0 0 1.05rem; }
+h1 {
+  font-weight: 300; font-style: italic;
+  font-size: clamp(2.5rem, 10vw, 4rem);
+  line-height: 1.05; margin: 0 0 1.15rem;
+}
+h2 {
+  font-weight: 300; font-style: italic;
+  font-size: clamp(2.2rem, 8vw, 3rem);
+  line-height: 1.1; color: var(--star); margin: 0 0 1.15rem;
+}
+em { color: var(--star); font-style: italic; }
+.hint { color: var(--mute); font-size: 1rem; }
+#bar {
+  position: fixed; z-index: 5; left: 0; top: env(safe-area-inset-top, 0px);
+  height: 2px; width: 0; background: var(--star);
+  box-shadow: 0 0 10px #ffd59e88;
+}
+#tap-note {
+  position: fixed; z-index: 4; left: 0; right: 0; bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  text-align: center; color: #aca5ccaa; font: 300 .78rem/1.4 "Newsreader", Georgia, serif;
+  letter-spacing: .04em; pointer-events: none; transition: opacity .8s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  section { transition: none; transform: none; }
+}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="bar" aria-hidden="true"></div>
+<div id="tap-note">scroll slowly · touch the stars</div>
+
+<main>
+  <section>
+    <h1>A coincidence worth being grateful for</h1>
+    <p class="hint">For Eiffel. A little note from one small part of the universe to another.</p>
+  </section>
+
+  <section>
+    <p>Long before the world learned your name,<br>
+    stars were already making the elements<br>
+    that would one day become you.</p>
+    <p>They burned without knowing<br>
+    what their scattered remains would become.<br>
+    <em>I wish they could have seen.</em></p>
+  </section>
+
+  <section>
+    <p>Iron for your blood. Calcium for your bones.<br>
+    Carbon, oxygen, and all the quiet matter<br>
+    that has travelled farther than either of us can imagine.</p>
+    <p>Across an almost incomprehensible stretch of time,<br>
+    none of it had to find its way to you.<br>
+    And yet, here you are.</p>
+  </section>
+
+  <section>
+    <p>Still, knowing what you are made of<br>
+    would tell me almost nothing about who you are.</p>
+    <p>No inventory of atoms could explain<br>
+    the particular way your mind moves,<br>
+    the things that make you laugh,<br>
+    or the small details that make you <em>you</em>.</p>
+    <p>Somewhere between all those separate pieces,<br>
+    something singular came into being.</p>
+  </section>
+
+  <section>
+    <p>And then there is the part no telescope can show:<br>
+    the ordinary, human fact of being here.</p>
+    <p>I hope you give yourself room to be unfinished.<br>
+    You do not have to turn every difficult day<br>
+    into a lesson, or every year into an achievement.</p>
+    <p>Even when life feels harder to understand,<br>
+    I hope you remember that you are allowed<br>
+    to simply live it, one day at a time.</p>
+  </section>
+
+  <section>
+    <p>There were so many ways our lives<br>
+    could have passed without touching.</p>
+    <p>Different places. Different hours.<br>
+    A thousand tiny turns neither of us could predict.</p>
+    <p>I don't know whether to call it fate,<br>
+    coincidence, or just the strange mathematics of being alive.</p>
+    <p>I only know that, out of all those possibilities,<br>
+    <em>somehow, I got to know you.</em></p>
+  </section>
+
+  <section>
+    <p>Time keeps moving, even when a moment<br>
+    feels too good to leave behind.</p>
+    <p>We cannot hold a day still.<br>
+    We cannot return to the exact person<br>
+    we were when it happened.</p>
+    <p>But I think there is something quietly beautiful<br>
+    about getting to know someone while both of you<br>
+    are still becoming.</p>
+    <p>So, in this moment, I want to say:<br>
+    <em>I'm genuinely glad your life crossed mine.</em></p>
+  </section>
+
+  <section>
+    <h2>Happy birthday, Eiffel.</h2>
+    <p>I hope this next year gives you things<br>
+    worth looking forward to, people who make<br>
+    the days feel lighter, and enough quiet moments<br>
+    to hear your own thoughts clearly.</p>
+    <p>I hope you keep discovering the world<br>
+    without feeling that you have to solve all of it.<br>
+    I hope you keep becoming, at your own pace.</p>
+    <p>And if you ever wonder whether your presence<br>
+    makes a difference, I hope you remember this:</p>
+    <p><em>In a universe this vast, I am grateful<br>
+    that I get to know this particular person.</em></p>
+  </section>
+</main>
+
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const bar = document.getElementById('bar');
+const note = document.getElementById('tap-note');
+const sections = [...document.querySelectorAll('section')];
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const COUNT = 1100;
+const random = Math.random;
+const TAU = Math.PI * 2;
+const palette = ['#ffd59e', '#9dc1ff', '#f1edfa', '#ff9fb8'];
+
+let width, height, shapes = [], current = -1, rotation = 0;
+const particles = Array.from({length: COUNT}, (_, i) => ({
+  x: random() * 4 - 2, y: random() * 4 - 2, z: random() * 4 - 2,
+  vx: 0, vy: 0, sx: 0, sy: 0,
+  color: palette[i % 11 === 0 ? 3 : i % 3],
+  size: random() * 1.5 + .65
+}));
+
+const makeShape = fn => Array.from({length: COUNT}, (_, i) => fn(i, i / COUNT));
+
+function randomBall(radius) {
+  const u = random() * 2 - 1;
+  const angle = random() * TAU;
+  const ring = Math.sqrt(1 - u * u) * radius;
+  return [ring * Math.cos(angle), u * radius, ring * Math.sin(angle)];
+}
+
+function nameShape() {
+  const offscreen = document.createElement('canvas');
+  offscreen.width = 520;
+  offscreen.height = 150;
+  const pen = offscreen.getContext('2d');
+  pen.font = '400 112px "Newsreader", Georgia, serif';
+  pen.textAlign = 'center';
+  pen.textBaseline = 'middle';
+  pen.fillText('Eiffel', 260, 75);
+  const pixels = pen.getImageData(0, 0, 520, 150).data;
+  const points = [];
+  for (let y = 0; y < 150; y += 3) {
+    for (let x = 0; x < 520; x += 3) {
+      if (pixels[(y * 520 + x) * 4 + 3] > 128) {
+        points.push([(x - 260) / 205, (y - 75) / 205, 0]);
+      }
+    }
+  }
+  return makeShape(i => points[(i * 7919) % points.length]);
+}
+
+function buildShapes() {
+  const nodes = Array.from({length: 22}, () => randomBall(.95));
+  const links = nodes.flatMap((a, i) =>
+    nodes.map((b, j) => [a, b, i < j ? Math.hypot(a[0]-b[0], a[1]-b[1], a[2]-b[2]) : 9])
+  ).filter(link => link[2] < .95);
+
+  shapes = [
+    makeShape(() => randomBall(.3 + random() * 1.5)),
+    makeShape(i => randomBall(i % 3 ? .45 * Math.cbrt(random()) : .5 + Math.pow(random(), 3) * .7)),
+    makeShape((i, t) => {
+      if (i % 4 === 0) return randomBall(.2);
+      const angle = t * TAU * 29, tilt = i % 3 * Math.PI / 3;
+      const x = Math.cos(angle), y = .34 * Math.sin(angle);
+      return [x * Math.cos(tilt) - y * Math.sin(tilt), x * Math.sin(tilt) + y * Math.cos(tilt), .34 * Math.sin(angle)];
+    }),
+    makeShape((i, t) => {
+      const y = t * 2.2 - 1.1, angle = y * 4.5 + (i % 2) * Math.PI;
+      if (i % 9 === 0) {
+        const m = random() * 2 - 1;
+        return [.5 * m * Math.cos(y * 4.5), y, .5 * m * Math.sin(y * 4.5)];
+      }
+      return [.5 * Math.cos(angle), y, .5 * Math.sin(angle)];
+    }),
+    makeShape(i => {
+      if (i < 220) return nodes[i % 22].map(v => v + (random() - .5) * .08);
+      const [a, b] = links[i % links.length], t = random();
+      return a.map((v, k) => v + (b[k] - v) * t);
+    }),
+    makeShape((i, t) => {
+      const angle = t * TAU * 13, side = i % 2 ? 1 : -1;
+      return [side * .35 + .7 * Math.cos(angle), .7 * Math.sin(angle) * .8, side * .25 * Math.sin(angle)];
+    }),
+    makeShape(i => {
+      const y = random() * 2 - 1, radius = .08 + .75 * Math.abs(y), angle = random() * TAU;
+      const spread = i % 5 ? 1 : random();
+      return [radius * Math.cos(angle) * spread, y, radius * Math.sin(angle) * spread];
+    }),
+    makeShape(i => {
+      const angle = random() * TAU, scale = (i % 2 ? Math.sqrt(random()) : 1) / 17;
+      return [16 * Math.pow(Math.sin(angle), 3) * scale,
+        -(13 * Math.cos(angle) - 5 * Math.cos(2*angle) - 2 * Math.cos(3*angle) - Math.cos(4*angle)) * scale,
+        (random() - .5) * .25];
+    }),
+    nameShape()
+  ];
+}
+
+function resize() {
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  width = innerWidth;
+  height = innerHeight;
+  canvas.width = width * ratio;
+  canvas.height = height * ratio;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+}
+
+function animate(time) {
+  const maxScroll = Math.max(1, document.documentElement.scrollHeight - height);
+  const activationLine = height * .61;
+  let active = 0;
+  sections.forEach((section, index) => {
+    if (section.getBoundingClientRect().top < activationLine) active = index;
+  });
+
+  if (active !== current) {
+    current = active;
+    rotation = 0;
+    sections.forEach((section, index) => section.classList.toggle('on', index === active));
+  }
+
+  const progress = Math.min(100, Math.max(0, scrollY / maxScroll * 100));
+  bar.style.width = progress + '%';
+  const atEnd = maxScroll - scrollY < height * .25;
+  const shape = shapes[atEnd ? 8 : active];
+
+  if (!reducedMotion) rotation += .004;
+  const angle = atEnd ? 0 : (active === 6 ? Math.sin(rotation * 2) * .5 : rotation);
+  const cos = Math.cos(angle), sin = Math.sin(angle);
+  const pulse = active === 7 && !atEnd && !reducedMotion
+    ? 1 + .045 * Math.pow(Math.max(0, Math.sin(time / 220)), 6) : 1;
+  const scale = Math.min(width * .4, height * .21) * pulse;
+  const centerX = width / 2, centerY = height * .25;
+  ctx.clearRect(0, 0, width, height);
+
+  particles.forEach((particle, index) => {
+    const target = shape[index];
+    const easing = reducedMotion ? 1 : .055;
+    particle.x += (target[0] - particle.x) * easing;
+    particle.y += (target[1] - particle.y) * easing;
+    particle.z += (target[2] - particle.z) * easing;
+    particle.vx *= .93; particle.vy *= .93;
+    particle.sx += particle.vx - particle.sx * .04;
+    particle.sy += particle.vy - particle.sy * .04;
+
+    const x = particle.x * cos + particle.z * sin;
+    const z = particle.z * cos - particle.x * sin;
+    const perspective = 3 / (3 - z * .7);
+    ctx.globalAlpha = Math.max(.2, Math.min(1, .65 + z * .35));
+    ctx.fillStyle = particle.color;
+    const size = particle.size * perspective;
+    ctx.fillRect(centerX + x * scale * perspective + particle.sx,
+      centerY + particle.y * scale * perspective + particle.sy, size, size);
+  });
+
+  requestAnimationFrame(animate);
+}
+
+addEventListener('pointerdown', event => {
+  if (reducedMotion) return;
+  const baseScale = Math.min(width * .4, height * .21);
+  particles.forEach(particle => {
+    const dx = width / 2 + particle.x * baseScale - event.clientX;
+    const dy = height * .25 + particle.y * baseScale - event.clientY;
+    const distance = Math.hypot(dx, dy) + 1;
+    if (distance < 130) {
+      particle.vx += dx / distance * (130 - distance) / 12;
+      particle.vy += dy / distance * (130 - distance) / 12;
+    }
+  });
+});
+
+let noteTimer;
+addEventListener('scroll', () => {
+  note.style.opacity = '0';
+  clearTimeout(noteTimer);
+  noteTimer = setTimeout(() => { note.style.opacity = '.65'; }, 1800);
+}, {passive: true});
+
+addEventListener('resize', resize);
+document.fonts.load('400 40px "Newsreader"').catch(() => {}).then(() => {
+  resize();
+  buildShapes();
+  requestAnimationFrame(animate);
+});
+</script>
+</body>
+</html>
